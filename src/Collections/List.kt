@@ -9,3 +9,4 @@ fun main(){
 //    shapes.removeAt(0)
     println(shapes)
 }
+
